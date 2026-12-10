@@ -17,6 +17,7 @@ const bankNotification = require("./routes/BankNotifications");
 const bloodBottles = require("./routes/BloodBottles");
 const patient= require("./routes/Patient");
 const bloodRequest = require("./routes/BloodRequest");
+const health = require("./routes/Health");
 
 const corsOptions = {
   origin: "*",
@@ -50,6 +51,7 @@ app.use("/BankNotification", bankNotification);
 app.use("/bloodBottle", bloodBottles);
 app.use("/patient", patient);
 app.use("/bloodRequest", bloodRequest);
+app.use("/api/health", health);
 
 mongoose
   .connect(db.DATABASE)
